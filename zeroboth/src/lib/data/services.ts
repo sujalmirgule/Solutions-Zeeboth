@@ -1,0 +1,112 @@
+import type { Service, ServiceCategory } from "@/types";
+
+export const serviceCategories: ServiceCategory[] = [
+  { id: 1, name: "Web", slug: "web", description: "Digital experiences and web platforms.", icon: "Globe", displayOrder: 1 },
+  { id: 2, name: "Software", slug: "software", description: "Custom software and business systems.", icon: "Code2", displayOrder: 2 },
+  { id: 3, name: "Mobile", slug: "mobile", description: "Native and cross-platform applications.", icon: "Smartphone", displayOrder: 3 },
+  { id: 4, name: "AI", slug: "ai", description: "AI integration and automation.", icon: "Sparkles", displayOrder: 4 },
+  { id: 5, name: "Cloud", slug: "cloud", description: "Cloud infrastructure and migration.", icon: "Cloud", displayOrder: 5 },
+  { id: 6, name: "Security", slug: "security", description: "Application and infrastructure security.", icon: "ShieldCheck", displayOrder: 6 },
+  { id: 7, name: "Marketing", slug: "marketing", description: "Digital growth and performance marketing.", icon: "TrendingUp", displayOrder: 7 },
+];
+
+// Representative subset shown on the homepage. The eventual /services/[slug]
+// route will support 150+ records without any additional frontend files.
+export const services: Service[] = [
+  {
+    id: 1, categoryId: 1, name: "Business Website Development", slug: "business-website-development",
+    shortDescription: "Marketing and corporate websites built for performance and conversion.",
+    heroTitle: "Business Website Development", heroDescription: "Fast, accessible, conversion-focused websites.",
+    overview: "", featured: true, status: "active",
+    seoTitle: "Business Website Development | Zeroboth Solutions",
+    seoDescription: "Professional business website development services.",
+  },
+  {
+    id: 2, categoryId: 1, name: "E-commerce Development", slug: "ecommerce-development",
+    shortDescription: "Storefronts, checkout flows and catalog systems that scale.",
+    heroTitle: "E-commerce Development", heroDescription: "Full-featured online stores.",
+    overview: "", featured: true, status: "active",
+    seoTitle: "E-commerce Development | Zeroboth Solutions",
+    seoDescription: "E-commerce platform development services.",
+  },
+  {
+    id: 3, categoryId: 2, name: "Custom Software Development", slug: "custom-software-development",
+    shortDescription: "Purpose-built systems designed around your actual workflows.",
+    heroTitle: "Custom Software Development", heroDescription: "Software shaped around your business.",
+    overview: "", featured: true, status: "active",
+    seoTitle: "Custom Software Development | Zeroboth Solutions",
+    seoDescription: "Custom software development services.",
+  },
+  {
+    id: 4, categoryId: 2, name: "CRM Development", slug: "crm-development",
+    shortDescription: "Customer relationship systems tailored to your sales process.",
+    heroTitle: "CRM Development", heroDescription: "CRM systems built around how your team sells.",
+    overview: "", featured: true, status: "active",
+    seoTitle: "CRM Development | Zeroboth Solutions",
+    seoDescription: "CRM development services.",
+  },
+  {
+    id: 5, categoryId: 2, name: "ERP Development", slug: "erp-development",
+    shortDescription: "Connected systems for operations, inventory and finance.",
+    heroTitle: "ERP Development", heroDescription: "Enterprise resource planning, built to fit.",
+    overview: "", featured: true, status: "active",
+    seoTitle: "ERP Development | Zeroboth Solutions",
+    seoDescription: "ERP development services.",
+  },
+  {
+    id: 6, categoryId: 3, name: "Flutter App Development", slug: "flutter-app-development",
+    shortDescription: "Cross-platform mobile applications from a single codebase.",
+    heroTitle: "Flutter App Development", heroDescription: "One codebase, native performance.",
+    overview: "", featured: true, status: "active",
+    seoTitle: "Flutter App Development | Zeroboth Solutions",
+    seoDescription: "Flutter app development services.",
+  },
+  {
+    id: 7, categoryId: 4, name: "AI Consulting", slug: "ai-consulting",
+    shortDescription: "Identify where AI can realistically reduce cost or effort.",
+    heroTitle: "AI Consulting", heroDescription: "Practical AI strategy, not hype.",
+    overview: "", featured: true, status: "active",
+    seoTitle: "AI Consulting | Zeroboth Solutions",
+    seoDescription: "AI consulting services.",
+  },
+  {
+    id: 8, categoryId: 4, name: "Business Process Automation", slug: "business-process-automation",
+    shortDescription: "Connect systems and remove repetitive manual work.",
+    heroTitle: "Business Process Automation", heroDescription: "Automate the repeatable parts of the business.",
+    overview: "", featured: true, status: "active",
+    seoTitle: "Business Process Automation | Zeroboth Solutions",
+    seoDescription: "Business process automation services.",
+  },
+  {
+    id: 9, categoryId: 1, name: "WordPress Development", slug: "wordpress-development",
+    shortDescription: "Managed, secure WordPress builds for content-driven sites.",
+    heroTitle: "WordPress Development", heroDescription: "WordPress done properly.",
+    overview: "", featured: false, status: "active",
+    seoTitle: "WordPress Development | Zeroboth Solutions",
+    seoDescription: "WordPress development services.",
+  },
+  {
+    id: 10, categoryId: 5, name: "Cloud Migration", slug: "cloud-migration",
+    shortDescription: "Move workloads to the cloud with minimal disruption.",
+    heroTitle: "Cloud Migration", heroDescription: "Migrate without the downtime.",
+    overview: "", featured: false, status: "active",
+    seoTitle: "Cloud Migration | Zeroboth Solutions",
+    seoDescription: "Cloud migration services.",
+  },
+  {
+    id: 11, categoryId: 6, name: "Security Assessment", slug: "security-assessment",
+    shortDescription: "Identify and close gaps across your applications and infrastructure.",
+    heroTitle: "Security Assessment", heroDescription: "Know where you're exposed.",
+    overview: "", featured: false, status: "active",
+    seoTitle: "Security Assessment | Zeroboth Solutions",
+    seoDescription: "Security assessment services.",
+  },
+  {
+    id: 12, categoryId: 7, name: "Performance Marketing", slug: "performance-marketing",
+    shortDescription: "Paid acquisition programs built around measurable return.",
+    heroTitle: "Performance Marketing", heroDescription: "Growth you can measure.",
+    overview: "", featured: false, status: "active",
+    seoTitle: "Performance Marketing | Zeroboth Solutions",
+    seoDescription: "Performance marketing services.",
+  },
+];
